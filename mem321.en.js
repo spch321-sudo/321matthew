@@ -42,7 +42,7 @@ const MEM_BANK = {
        pic: "In a field there is a sower; out of the soil a great tree grows, with birds in its branches. In one corner of the field, someone kneels down and digs up a shining treasure chest." },
   14: { ask: ["What does Jesus say to the terrified disciples?", 27, 27], cloze: ["Cheer up", "afraid"],
        keys: [["Bread", "Jesus feeds five thousand with five loaves and two fish", "14:13–21"], ["Walk", "Jesus walks on the sea toward the disciples and says, “It is I! Don’t be afraid”", "14:22–27"], ["Save", "As Peter sinks he cries, “Lord, save me!” and Jesus takes hold of him", "14:28–33"]],
-       pic: "A child offers up a small basket; beside him, on the sea at night, one stretches out his hand and takes hold of a man who is sinking." },
+       pic: "A disciple offers up a small basket holding five loaves and two fish; beside him, on the sea at night, one stretches out his hand and takes hold of a man who is sinking." },
   15: { ask: ["What does Jesus say to the woman about her faith?", 28, 28], cloze: ["great is your faith", "done"],
        keys: [["Heart", "Worship must come from the heart; what defiles a person is what comes out of the mouth", "15:1–20"], ["Faith", "The Canaanite woman keeps on asking, and Jesus praises her great faith", "15:21–28"], ["Filled", "With seven loaves Jesus feeds four thousand until they are filled", "15:32–39"]],
        pic: "A mother kneels in the dust, looking up at the one in front of her; on the other side, a crowd sits on the ground, each one holding a piece of bread." },
